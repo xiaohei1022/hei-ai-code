@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务记录网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>我的任务清单</h1>
+            <p>记录和管理您的日常任务</p>
+        </header>
+
+        <main class="main-content">
+            <section class="add-task-section">
+                <div class="input-group">
+                    <input type="text" id="taskInput" placeholder="输入新任务..." class="task-input">
+                    <button id="addTaskBtn" class="add-btn">添加任务</button>
+                </div>
+            </section>
+
+            <section class="tasks-section">
+                <div class="tasks-header">
+                    <h2>任务列表</h2>
+                    <span id="taskCount" class="task-count">0 个任务</span>
+                </div>
+                
+                <div id="tasksContainer" class="tasks-container">
+                    <!-- 任务将通过 JavaScript 动态添加 -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 任务记录网站</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

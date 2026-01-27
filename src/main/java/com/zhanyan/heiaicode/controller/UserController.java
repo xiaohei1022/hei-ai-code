@@ -3,11 +3,13 @@ package com.zhanyan.heiaicode.controller;
 import com.mybatisflex.core.paginate.Page;
 import com.zhanyan.heiaicode.annotation.AuthCheck;
 import com.zhanyan.heiaicode.common.BaseResponse;
+import com.zhanyan.heiaicode.common.DeleteRequest;
 import com.zhanyan.heiaicode.common.ResultUtils;
 import com.zhanyan.heiaicode.constant.UserConstant;
+import com.zhanyan.heiaicode.exception.BusinessException;
 import com.zhanyan.heiaicode.exception.ErrorCode;
 import com.zhanyan.heiaicode.exception.ThrowUtils;
-import com.zhanyan.heiaicode.model.dto.*;
+import com.zhanyan.heiaicode.model.dto.user.*;
 import com.zhanyan.heiaicode.model.vo.LoginUserVO;
 import com.zhanyan.heiaicode.model.vo.UserVO;
 import jakarta.annotation.Resource;
@@ -118,16 +120,16 @@ public class UserController {
     }
 
     /**
-     * 删除。
-     *
-     * @param userDeleteRequest
-     * @return {@code true} 删除成功，{@code false} 删除失败
+     * 删除用户
      */
-    @DeleteMapping("/delete")
-    public BaseResponse<Boolean> remove(@RequestBody UserDeleteRequest userDeleteRequest) {
-        ThrowUtils.throwIf(userDeleteRequest == null, ErrorCode.PARAMS_ERROR);
-        boolean remove = userService.remove(userDeleteRequest.getId());
-        return ResultUtils.success(remove);
+    @PostMapping("/delete")
+    @AuthCheck(mustRole = UserConstant.ADMIN_ROLE)
+    public BaseResponse<Boolean> deleteUser(@RequestBody DeleteRequest deleteRequest) {
+        if (deleteRequest == null || deleteRequest.getId() <= 0) {
+            throw new BusinessException(ErrorCode.PARAMS_ERROR);
+        }
+        boolean b = userService.removeById(deleteRequest.getId());
+        return ResultUtils.success(b);
     }
 
     /**
@@ -160,8 +162,8 @@ public class UserController {
      * @param userQueryRequest 分页对象
      * @return 分页对象
      */
-    @GetMapping("/list/page/vo")
-    public BaseResponse<Page<UserVO>> page(@RequestBody UserQueryRequest userQueryRequest) {
+    @PostMapping("/list/page/vo")
+    public BaseResponse<Page<UserVO>> listUserVoByPage(@RequestBody UserQueryRequest userQueryRequest) {
         ThrowUtils.throwIf(userQueryRequest == null, ErrorCode.PARAMS_ERROR);
         Page<User> userPage = userService.queryPage(userQueryRequest);
 

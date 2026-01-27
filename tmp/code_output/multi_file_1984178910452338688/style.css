@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+header { background-color: #333; color: white; padding: 1rem; text-align: center; }
+main { padding: 1rem; max-width: 800px; margin: 0 auto; }
+article { background-color: white; padding: 1rem; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+footer { text-align: center; padding: 1rem; background-color: #333; color: white; }
+img { max-width: 100%; height: auto; }

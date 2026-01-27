@@ -2,10 +2,10 @@ package com.zhanyan.heiaicode.service;
 
 import com.mybatisflex.core.paginate.Page;
 import com.mybatisflex.core.service.IService;
-import com.zhanyan.heiaicode.model.dto.UserAddRequest;
-import com.zhanyan.heiaicode.model.dto.UserQueryRequest;
-import com.zhanyan.heiaicode.model.dto.UserRegisterRequest;
-import com.zhanyan.heiaicode.model.dto.UserUpdateRequest;
+import com.zhanyan.heiaicode.model.dto.user.UserAddRequest;
+import com.zhanyan.heiaicode.model.dto.user.UserQueryRequest;
+import com.zhanyan.heiaicode.model.dto.user.UserRegisterRequest;
+import com.zhanyan.heiaicode.model.dto.user.UserUpdateRequest;
 import com.zhanyan.heiaicode.model.entity.User;
 import com.zhanyan.heiaicode.model.vo.LoginUserVO;
 import com.zhanyan.heiaicode.model.vo.UserVO;

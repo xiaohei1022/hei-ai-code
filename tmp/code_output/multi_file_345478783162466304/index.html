@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">我的博客</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero" id="home">
+            <h1>欢迎来到我的博客</h1>
+            <p>分享技术、生活和思考</p>
+        </section>
+
+        <section class="blog-posts">
+            <h2>最新文章</h2>
+            <div class="posts-grid">
+                <article class="post-card">
+                    <img src="https://picsum.photos/400/250?random=1" alt="博客文章图片">
+                    <div class="post-content">
+                        <h3>前端开发的最佳实践</h3>
+                        <p>探讨现代前端开发中的最佳实践和工具链...</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+                <article class="post-card">
+                    <img src="https://picsum.photos/400/250?random=2" alt="博客文章图片">
+                    <div class="post-content">
+                        <h3>JavaScript ES6+ 新特性</h3>
+                        <p>深入了解JavaScript ES6及以后版本的新特性...</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+                <article class="post-card">
+                    <img src="https://picsum.photos/400/250?random=3" alt="博客文章图片">
+                    <div class="post-content">
+                        <h3>响应式设计指南</h3>
+                        <p>创建适应各种设备的响应式网站设计...</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>关于我</h2>
+            <div class="about-content">
+                <img src="https://picsum.photos/200/200?random=4" alt="个人头像" class="avatar">
+                <div class="about-text">
+                    <p>我是一名前端开发者，热爱技术和分享。在这里，我会分享我的学习笔记、项目经验和生活感悟。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <p>&copy; 2023 我的个人博客. 保留所有权利.</p>
+        <div class="social-links">
+            <a href="#">GitHub</a>
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

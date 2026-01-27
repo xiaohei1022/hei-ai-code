@@ -1,0 +1,1 @@
+document.getElementById('loginForm').addEventListener('submit',function(e){e.preventDefault();alert('登录成功！');});
